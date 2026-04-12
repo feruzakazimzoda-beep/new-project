@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="s.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="header">     
+        <div class="container">
+            <div class="logo">
+                <img src="logo.jpg" alt="Swigo Logo">
+            </div>
+            <nav class="nav">
+                <ul>
+                    <li><a href="#">Home <i class="fas fa-chevron-down"></i></a></li>
+                    <li><a href="#">Pages <i class="fas fa-chevron-down"></i></a></li>
+                    <li><a href="#">Shop <i class="fas fa-chevron-down"></i></a></li>
+                    <li><a href="#">Blogs <i class="fas fa-chevron-down"></i></a></li>
+                    <li><a href="#">Contact Us</a></li>
+                </ul>
+            </nav>
+            <div class="header-icons">
+                <button class="icon-btn"><i class="far fa-user"></i></button>
+                <button class="icon-btn cart-btn">
+                    <i class="fas fa-shopping-basket"></i>
+                    <span class="badge">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-overlay">
+            <h1>Menu Style 3</h1>
+            <div class="breadcrumb">
+                <a href="#">Home</a> <span>&gt;</span> <a href="#" class="active">Menu Style 3</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="menu-section container">
+        <div class="filter-wrapper">
+            <div class="filter-tabs">
+                <button class="filter-btn active" data-category="all">
+                    <i class="fas fa-utensils"></i> All
+                </button>
+                <button class="filter-btn" data-category="drinks">
+                    <i class="fas fa-cocktail"></i> Drinks
+                </button>
+                <button class="filter-btn" data-category="pizza">
+                    <i class="fas fa-pizza-slice"></i> Pizza
+                </button>
+                <button class="filter-btn" data-category="salad">
+                    <i class="fas fa-leaf"></i> Salad
+                </button>
+                <button class="filter-btn" data-category="spicy">
+                    <i class="fas fa-fire"></i> Spicy
+                </button>
+                <button class="filter-btn" data-category="sweets">
+                    <i class="fas fa-birthday-cake"></i> Sweets
+                </button>
+            </div>
+            <button class="view-all-btn">View All</button>
+        </div>
+
+        <div class="menu-grid" id="menu-grid">
+            <div class="menu-card" data-category="spicy">
+                <div class="card-img">
+                    <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?q=80&w=500" alt="Burger">
+                    <span class="discount">20%</span>
+                    <span class="rating"><i class="fas fa-star"></i> 5.00</span>
+                </div>
+                <div class="card-content">
+                    <h3>Double Patty Veg Burger</h3>
+                    <p>There are many variations of passages of Lorem Ipsum available, but the.</p>
+                    <div class="price">$40.00</div>
+                </div>
+            </div>
+            <div class="menu-card" data-category="spicy">
+                <div class="card-img">
+                    <img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?q=80&w=500" alt="Chicken Burger">
+                    <span class="discount">30%</span>
+                    <span class="rating"><i class="fas fa-star"></i> 5.00</span>
+                </div>
+                <div class="card-content">
+                    <h3>Chicken Burger</h3>
+                    <p>Nestled between two golden, toasted brioche buns, the burger boasts a symphony.</p>
+                    <div class="price">$17.56</div>
+                </div>
+            </div>
+            <div class="menu-card" data-category="pizza">
+                <div class="card-img">
+                    <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?q=80&w=500" alt="Pizza">
+                    <span class="discount">20%</span>
+                    <span class="rating"><i class="fas fa-star"></i> 4.00</span>
+                </div>
+                <div class="card-content">
+                    <h3>Pineapple Pizza</h3>
+                    <p>Embark on a culinary journey to a tropical haven with our tantalizing.</p>
+                    <div class="price">$24.50</div>
+                </div>
+            </div>
+            <div class="menu-card" data-category="salad">
+                <div class="card-img">
+                    <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?q=80&w=500" alt="Soup">
+                    <span class="discount">11%</span>
+                    <span class="rating"><i class="fas fa-star"></i> 3.00</span>
+                </div>
+                <div class="card-content">
+                    <h3>Pineapple Soup</h3>
+                    <p>Crafted with the freshest, sun-kissed pineapples, our chef transforms fruit.</p>
+                    <div class="price">$11.02</div>
+                </div>
+            </div>
+            <div class="menu-card" data-category="sweets">
+                <div class="card-img">
+                    <img src="https://images.unsplash.com/photo-1496116218417-1a781b1c416c?q=80&w=500" alt="Momos">
+                    <span class="discount">17%</span>
+                    <span class="rating"><i class="fas fa-star"></i> 3.00</span>
+                </div>
+                <div class="card-content">
+                    <h3>Momos</h3>
+                    <p>Served with love and accompanied by our signature dipping sauce, each bite.</p>
+                    <div class="price">$50.00</div>
+                </div>
+            </div>
+            <div class="menu-card" data-category="sweets">
+                <div class="card-img">
+                    <img src="https://i.pinimg.com/1200x/3d/d0/d5/3dd0d5e8fe8ac76862a2fb5545431964.jpg" alt="Pancake">
+                    <span class="discount">5%</span>
+                    <span class="rating"><i class="fas fa-star"></i> 5.00</span>
+                </div>
+                <div class="card-content">
+                    <h3>Pancake</h3>
+                    <p>Start your day on a delightful note with our Fluffy Morning Delight.</p>
+                    <div class="price">$12.20</div>
+                </div>
+            </div>
+            <div class="menu-card" data-category="sweets">
+                <div class="card-img">
+                    <img src="https://i.pinimg.com/1200x/b3/a3/a0/b3a3a041302eabe9ff3d280942b4f9fe.jpg" alt="Honey Bread">
+                    <span class="discount">8%</span>
+                    <span class="rating"><i class="fas fa-star"></i> 4.00</span>
+                </div>
+                <div class="card-content">
+                    <h3>Honey Bread</h3>
+                    <p>Our artisanal bread is lovingly crafted using premium flour and generous.</p>
+                    <div class="price">$15.00</div>
+                </div>
+            </div>
+            <div class="menu-card" data-category="spicy">
+                <div class="card-img">
+                    <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?q=80&w=500" alt="Aloo Tikki">
+                    <span class="discount">17%</span>
+                    <span class="rating"><i class="fas fa-star"></i> 4.00</span>
+                </div>
+                <div class="card-content">
+                    <h3>Aloo Tikki Burger</h3>
+                    <p>Whether you're a spice enthusiast or a curious palate adventurer, our Aloo.</p>
+                    <div class="price">$50.00</div>
+                </div>
+            </div>
+            <div class="menu-card" data-category="salad">
+                <div class="card-img">
+                    <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?q=80&w=500" alt="Salad">
+                    <span class="discount">10%</span>
+                    <span class="rating"><i class="fas fa-star"></i> 4.50</span>
+                </div>
+                <div class="card-content">
+                    <h3>Green Salad</h3>
+                    <p>Refresh your senses with our Garden Fresh Green Salad - a vibrant.</p>
+                    <div class="price">$45.00</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <h3>CONTACT US</h3>
+                <p><i class="fas fa-map-marker-alt"></i> 1247/Plot No. 39, 15th Phase, Colony, Kkatpally, Hyderabad</p>
+                <p><i class="fas fa-phone"></i> +91 987-654-3210<br>+91 123-456-7890</p>
+                <p><i class="fas fa-envelope"></i> info@example.com</p>
+            </div>
+            <div class="footer-col">
+                <h3>OUR LINKS</h3>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Faq</a></li>
+                    <li><a href="#">Team</a></li>
+                    <li><a href="#">Team Details</a></li>
+                    <li><a href="#">Testimonial</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>OUR SERVICES</h3>
+                <ul>
+                    <li><a href="#">Awesome Team</a></li>
+                    <li><a href="#">Table Service</a></li>
+                    <li><a href="#">Order Tokan</a></li>
+                    <li><a href="#">Quick Delivery</a></li>
+                    <li><a href="#">Fresh Healthy Food</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>HELP CENTER</h3>
+                <ul>
+                    <li><a href="#">Service</a></li>
+                    <li><a href="#">Service Detail</a></li>
+                    <li><a href="#">Coming Soon</a></li>
+                    <li><a href="#">Under Maintenance</a></li>
+                    <li><a href="#">Error 404</a></li>
+                </ul>
+            </div>
+        </div>
+        
+    </footer>
+
+    <script src="s.js"></script>
+</body>
+</html>
